@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "SafeSOS Native App",
+    "slug": "safesos-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/safesos-icon.png",
+    "scheme": "safesos-native",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {},
+    "web": {
+      "favicon": "./assets/images/safesos-icon.png"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
